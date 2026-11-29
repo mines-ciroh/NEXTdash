@@ -1,1 +1,1 @@
-var today = "Wed Nov 25 2026";
+var today = "Sun Nov 29 2026";
